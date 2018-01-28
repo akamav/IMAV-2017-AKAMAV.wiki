@@ -40,6 +40,9 @@ Moreover, the servo function must be defined. Be sure, to connect the servos in 
 |SERVO6_REVERSED|1||0:Normal 1:Reversed|”|
 
 
+### Flight Test Preparation
+
+weg?
 
 |Command|Value|Units|Options|Description|
 | --- | --- | --- | --- | --- |
@@ -51,13 +54,14 @@ Moreover, the servo function must be defined. Be sure, to connect the servos in 
 |FLTMODE5|4||”|Flight mode for switch position 5 (1621 to 1749)|
 |FLTMODE6|0||”|Flight mode for switch position 6 (1750 to 2049)|
 
-
+weg?
 
 |Command|Value|Units|Options|Description|
 | --- | --- | --- | --- | --- |
 |FS_LONG_ACTN|1||0:Continue 1:ReturnToLaunch 2:Glide 3:Deploy Parachute|The action to take on a long (FS_LONG_TIMEOUT seconds) failsafe event. If the aircraft was in a stabilization or manual mode when failsafe started and a long failsafe occurs then it will change to RTL mode if FS_LONG_ACTN is 0 or 1, and will change to FBWA if FS_LONG_ACTN is set to 2. If the aircraft was in an auto mode (such as AUTO or GUIDED) when the failsafe started then it will continue in the auto mode if FS_LONG_ACTN is set to 0, will change to RTL mode if FS_LONG_ACTN is set to 1 and will change to FBWA mode if FS_LONG_ACTN is set to 2. If FS_LONG_ACTION is set to 3, the parachute will be deployed (make sure the chute is configured and enabled).|
 
 
+The commanded attitude of the aircraft can be limited by the following parameters.
 
 |Command|Value|Units|Options|Description|
 | --- | --- | --- | --- | --- |
@@ -67,8 +71,9 @@ Moreover, the servo function must be defined. Be sure, to connect the servos in 
 |STALL_PREVENTION|0|0:Disabled 1:Enabled|This controls the use of stall prevention techniques, including roll limits at low speed and raising the minimum airspeed in turns. The limits are based on the aerodynamic load factor of a banked turn. This option relies on the correct ARSPD_FBW_MIN value being set correctly. Note that if you don't have an airspeed sensor then stall prevention will use an airspeed estimate based on the ground speed plus a wind estimate taken from the response of the autopilot banked turns. That synthetic airspeed estimate may be inaccurate, so you should not assume that stall prevention with no airspeed sensor will be effective.|
 
 
+### Hand Launch and Belly Landing
 
-
+For hand launch the following parameters have to be adjusted.
 
 |Command|Value|Units|Options|Description|
 | --- | --- | --- | --- | --- |
@@ -77,7 +82,7 @@ Moreover, the servo function must be defined. Be sure, to connect the servos in 
 |TKOFF_THR_MINSPD|1|m/s|0 30|Minimum GPS ground speed in m/s used by the speed check that un-suppresses throttle in auto-takeoff. This can be be used for catapult launches where you want the motor to engage only after the plane leaves the catapult, but it is preferable to use the TKOFF_THR_MINACC and TKOFF_THR_DELAY parameters for catapult launches due to the errors associated with GPS measurements. For hand launches with a pusher prop it is strongly advised that this parameter be set to a value no less than 4 m/s to provide additional protection against premature motor start. Note that the GPS velocity will lag the real velocity by about 0.5 seconds. The ground speed check is delayed by the TKOFF_THR_DELAY parameter.|
 
 
-
+As auto land in VTOL mode did not work, an automatic belly landing be achieved by defining the following parameters.
 
 
 |Command|Value|Units|Options|Description|
@@ -88,16 +93,21 @@ Moreover, the servo function must be defined. Be sure, to connect the servos in 
 |TECS_LAND_ARSPD|13|-1 127||When performing an autonomous landing, this value is used as the goal airspeed during approach.  Note that this parameter is not useful if your platform does not have an airspeed sensor (use TECS_LAND_THR instead).  If negative then this value is not used during landing.|
 
 
+### Auto-Mode and Mission Planning
+
+To automatically fly a mission you want to adjust the following parameters. 
 
 |Command|Value|Units|Options|Description|
 | --- | --- | --- | --- | --- |
 |NAVL1_PERIOD|8|s|1 60|Period in seconds of L1 tracking loop. This parameter is the primary control for aggressiveness of turns in auto mode. This needs to be larger for less responsive airframes. The default of 20 is quite conservative, but for most RC aircraft will lead to reasonable flight. For smaller more agile aircraft a value closer to 15 is appropriate, or even as low as 10 for some very agile aircraft. When tuning, change this value in small increments, as a value that is much too small (say 5 or 10 below the right value) can lead to very radical turns, and a risk of stalling.|
 |WP_LOITER_RAD|25|m|-32767 32767|Defines the distance from the waypoint center, the plane will maintain during a loiter. If you set this value to a negative number then the default loiter direction will be counter-clockwise instead of clockwise.|
 |WP_MAX_RADIUS|10|m|0 32767|Sets the maximum distance to a waypoint for the waypoint to be considered complete. This overrides the "cross the finish line" logic that is normally used to consider a waypoint complete. For normal AUTO behaviour this parameter should be set to zero. Using a non-zero value is only recommended when it is critical that the aircraft does approach within the given radius, and should loop around until it has done so. This can cause the aircraft to loop forever if its turn radius is greater than the maximum radius set.|
-|TRIM_ARSPD_CM|900|cm/s||Airspeed in cm/s to aim for when airspeed is enabled in auto mode. This is a calibrated (apparent) airspeed.|
+|TRIM_ARSPD_CM|1900|cm/s||Airspeed in cm/s to aim for when airspeed is enabled in auto mode. This is a calibrated (apparent) airspeed.|
 
 
+### PID Tuning - Hover Mode
 
+For the hover mode we found the following PID gains to be satisfying.
 
 |Command|Value|Units|Options|Description|
 | --- | --- | --- | --- | --- |
@@ -118,6 +128,7 @@ Moreover, the servo function must be defined. Be sure, to connect the servos in 
 |Q_PXY_P|1||0.500 2.000|Loiter position controller P gain.  Converts the distance (in the latitude direction) to the target location into a desired speed which is then passed to the loiter latitude rate controller|
 |Q_TAILSIT_ANGLE|30||5 80|This is the angle at which tailsitter aircraft will change from VTOL control to fixed wing control.|
 
+### PID Tuning - Cruise
 
 
 |Command|Value|Units|Options|Description|
