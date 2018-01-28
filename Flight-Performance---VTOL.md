@@ -116,3 +116,19 @@ In the table stated below we provide our detailed hardware setup.
 |Q_TAILSIT_ANGLE|30||5 80|This is the angle at which tailsitter aircraft will change from VTOL control to fixed wing control.|
 
 
+
+|Command|Value|Units|Options|Description|
+| --- | --- | --- | --- | --- |
+|PTCH2SRV_D|0.07||0 0.1|This is the gain from pitch rate to elevator. This adjusts the damping of the pitch control loop. It has the same effect as PTCH2SRV_D in the old PID controller and can be set to the same value, but without the spikes in servo demands. This gain helps to reduce pitching in turbulence. Some airframes such as flying wings that have poor pitch damping can benefit from increasing this gain term. This should be increased in 0.01 increments as too high a value can lead to a high frequency pitch oscillation that could overstress the airframe.|
+|PTCH2SRV_I|0.15||0 0.5|This is the gain applied to the integral of pitch angle. It has the same effect as PTCH2SRV_I in the old PID controller and can be set to the same value. Increasing this gain causes the controller to trim out constant offsets between demanded and measured pitch angle.|
+|PTCH2SRV_P|0.4||0.1 3.0|This is the gain from pitch angle to elevator. This gain works the same way as PTCH2SRV_P in the old PID controller and can be set to the same value.|
+|RLL2SRV_D|0.02||0 0.1|This is the gain from roll rate to aileron. This adjusts the damping of the roll control loop. It has the same effect as RLL2SRV_D in the old PID controller but without the spikes in servo demands. This gain helps to reduce rolling in turbulence. It should be increased in 0.01 increments as too high a value can lead to a high frequency roll oscillation that could overstress the airframe.|
+|RLL2SRV_I|0.1||0 1.0|This is the gain from the integral of bank angle to aileron. It has the same effect as RLL2SRV_I in the old PID controller. Increasing this gain causes the controller to trim out steady offsets due to an out of trim aircraft.|
+|RLL2SRV_P|0.8||0.1 4.0|This is the gain from bank angle error to aileron.|
+|RUDD_DT_GAIN|10|%|0 100|gain control from rudder to differential thrust|
+|KFF_RDDRMIX|0.02||0 1|The amount of rudder mix to apply during aileron movement 0 = 0 %, 1 = 100%|
+|YAW2SRV_DAMP|0.2||0 2|This is the gain from yaw rate to rudder. It acts as a damper on yaw motion. If a basic yaw damper is required, this gain term can be incremented, whilst leaving the YAW2SRV_SLIP and YAW2SRV_INT gains at zero. Note that unlike with a standard PID controller, if this damping term is zero then the integrator will also be disabled.|
+
+
+
+
