@@ -95,3 +95,24 @@ In the table stated below we provide our detailed hardware setup.
 
 
 
+
+|Command|Value|Units|Options|Description|
+| --- | --- | --- | --- | --- |
+|Q_A_ANG_PIT_P|3||3.000 12.000|Pitch axis angle controller P gain.  Converts the error between the desired pitch angle and actual angle to a desired pitch rate|
+|Q_A_ANG_RLL_P|2||3.000 12.000|Roll axis angle controller P gain.  Converts the error between the desired roll angle and actual angle to a desired roll rate|
+|Q_A_ANG_YAW_P|2||3.000 6.000|Yaw axis angle controller P gain.  Converts the error between the desired yaw angle and actual angle to a desired yaw rate|
+|Q_A_RAT_PIT_D|0.004||0.0 0.02|Pitch axis rate controller D gain.  Compensates for short-term change in desired pitch rate vs actual pitch rate|
+|Q_A_RAT_PIT_FF|0.2||0 0.5|Pitch axis rate controller feed forward|
+|Q_A_RAT_PIT_P|0.3||0.08 0.30|Pitch axis rate controller P gain.  Converts the difference between desired pitch rate and actual pitch rate into a motor speed output|
+|Q_A_RAT_RLL_D|0||0.0 0.02|Roll axis rate controller D gain.  Compensates for short-term change in desired roll rate vs actual roll rate|
+|Q_A_RAT_RLL_I|0.13||0.01 0.5|Roll axis rate controller I gain.  Corrects long-term difference in desired roll rate vs actual roll rate|
+|Q_A_RAT_RLL_P|0.3||0.08 0.30|Roll axis rate controller P gain.  Converts the difference between desired roll rate and actual roll rate into a motor speed output|
+|Q_A_RAT_YAW_D|0.03||0.000 0.02|Yaw axis rate controller D gain.  Compensates for short-term change in desired yaw rate vs actual yaw rate|
+|Q_A_RAT_YAW_FF|0.2||0 0.5|Yaw axis rate controller feed forward|
+|Q_A_RAT_YAW_I|0.01||0.010 0.05|Yaw axis rate controller I gain.  Corrects long-term difference in desired yaw rate vs actual yaw rate|
+|Q_A_RAT_YAW_P|0.6||0.10 0.50|Yaw axis rate controller P gain.  Converts the difference between desired yaw rate and actual yaw rate into a motor speed output|
+|Q_ANGLE_MAX|6000|cdeg|1000 8000|Maximum lean angle in all VTOL flight modes|
+|Q_PXY_P|1||0.500 2.000|Loiter position controller P gain.  Converts the distance (in the latitude direction) to the target location into a desired speed which is then passed to the loiter latitude rate controller|
+|Q_TAILSIT_ANGLE|30||5 80|This is the angle at which tailsitter aircraft will change from VTOL control to fixed wing control.|
+
+
