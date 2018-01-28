@@ -77,4 +77,10 @@ In the table stated below we provide our detailed hardware setup.
 
 
 
+|Command|Value|Units|Options|Description|
+|LAND_ABORT_THR|1||0:Disabled  1:Enabled|Allow a landing abort to trigger with a throttle > 95%|
+|LAND_FLARE_SEC|2|s|Vertical time before landing point at which to lock heading and flare with the motor stopped. This is vertical time, and is calculated based solely on the current height above the ground and the current descent rate.  Set to 0 if you only wish to flare based on altitude (see LAND_FLARE_ALT).|
+|LAND_PITCH_CD|0|cdeg|Used in autoland to give the minimum pitch in the final stage of landing (after the flare). This parameter can be used to ensure that the final landing attitude is appropriate for the type of undercarriage on the aircraft. Note that it is a minimum pitch only - the landing code will control pitch above this value to try to achieve the configured landing sink rate.|
+|TECS_LAND_ARSPD|13|-1 127||When performing an autonomous landing, this value is used as the goal airspeed during approach.  Note that this parameter is not useful if your platform does not have an airspeed sensor (use TECS_LAND_THR instead).  If negative then this value is not used during landing.|
+
 
