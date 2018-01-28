@@ -27,3 +27,14 @@ In the table stated below we provide our detailed hardware setup.
 |Q_FRAME_CLASS|10||0:Undefined  1:Quad  2:Hexa  3:Octa  4:OctaQuad  5:Y6  7:Tri  10: TailSitter|Controls major frame class for multicopter component|
 
 
+
+|Command|Value|Units|Options|Description|
+| --- | --- | --- | --- | --- |
+|SERVO1_FUNCTION|74||[...] 70:Throttle 71:TrackerYaw 72:TrackerPitch 73:ThrottleLeft 74:ThrottleRight 75:tiltMotorLeft 76:tiltMotorRight 77:ElevonLeft 78:ElevonRight 79:VTailLeft 80:VTailRight [...]|Function assigned to this servo. Seeing this to Disabled(0) will setup this output for control by auto missions or MAVLink servo set commands. any other value will enable the corresponding function|
+|SERVO2_FUNCTION|73||”|”|
+|SERVO5_FUNCTION|78||”|”|
+|SERVO6_FUNCTION|77||”|”|
+|SERVO6_REVERSED|1||0:Normal 1:Reversed|”|
+
+
+
