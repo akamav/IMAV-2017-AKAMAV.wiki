@@ -19,3 +19,10 @@ In the table stated below we provide our detailed hardware setup.
 | Transmitter | FrSky Taranis X9D Plus | | |
 | Ground Station | Notebook with 433MHz Telemtry Module | | |
 
+
+
+|Command|Value|Units|Options|Description|
+|Q_ENABLE|1||0:Disable 1:Enable 2:Enable VTOL AUTO|This enables QuadPlane functionality, assuming multicopter motors start on output 5. If this is set to 2 then when starting AUTO mode it will initially be in VTOL AUTO mode.|
+|Q_FRAME_CLASS|10||0:Undefined  1:Quad  2:Hexa  3:Octa  4:OctaQuad  5:Y6  7:Tri  10: TailSitter|Controls major frame class for multicopter component|
+
+
