@@ -1,4 +1,4 @@
-In this section we want to provide more informations about the whole building process of the Arkbird VTOL used for the Flight Performance Task in IMAV 2017.
+In this section we want to provide more informations about the whole building process of the Arkbird VTOL used for the Flight Performance Task at IMAV 2017.
 
 ### Hardware Configuration
 In the table stated below we provide our detailed hardware setup.
