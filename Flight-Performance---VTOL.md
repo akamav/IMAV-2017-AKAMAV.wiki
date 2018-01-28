@@ -38,3 +38,16 @@ In the table stated below we provide our detailed hardware setup.
 
 
 
+|Command|Value|Units|Options|Description|
+| --- | --- | --- | --- | --- |
+|FLTMODE_CH|5|||RC Channel to use for flight mode control|
+|FLTMODE1|10||0:Manual 1:CIRCLE 2:STABILIZE 3:TRAINING 4:ACRO 5:FBWA 6:FBWB 7:CRUISE 8:AUTOTUNE 10:Auto 11:RTL 12:Loiter 14:AVOID_ADSB 15:Guided 17:QSTABILIZE 18:QHOVER 19:QLOITER 20:QLAND 21:QRTL|Flight mode for switch position 1 (910 to 1230 and above 2049)|
+|FLTMODE2|17||”|Flight mode for switch position 2 (1231 to 1360)|
+|FLTMODE3|5|||”|Flight mode for switch position 3 (1361 to 1490)|
+|FLTMODE4|12||”|Flight mode for switch position 4 (1491 to 1620)|
+|FLTMODE5|4||”|Flight mode for switch position 5 (1621 to 1749)|
+|FLTMODE6|0||”|Flight mode for switch position 6 (1750 to 2049)|
+
+
+
+
