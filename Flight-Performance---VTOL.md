@@ -56,5 +56,15 @@ In the table stated below we provide our detailed hardware setup.
 
 
 
+|Command|Value|Units|Options|Description|
+| --- | --- | --- | --- | --- |
+|LIM_PITCH_MAX|3000|cdeg|0 9000|The maximum commanded pitch up angle|
+|LIM_PITCH_MIN|-3000|cdeg|-9000 0|The minimum commanded pitch down angle|
+|LIM_ROLL_CD|7000|cdeg|0 9000|The maximum commanded bank angle in either direction|
+|STALL_PREVENTION|0|0:Disabled 1:Enabled|This controls the use of stall prevention techniques, including roll limits at low speed and raising the minimum airspeed in turns. The limits are based on the aerodynamic load factor of a banked turn. This option relies on the correct ARSPD_FBW_MIN value being set correctly. Note that if you don't have an airspeed sensor then stall prevention will use an airspeed estimate based on the ground speed plus a wind estimate taken from the response of the autopilot banked turns. That synthetic airspeed estimate may be inaccurate, so you should not assume that stall prevention with no airspeed sensor will be effective.|
+
+
+
+
 
 
