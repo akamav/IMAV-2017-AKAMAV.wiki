@@ -13,7 +13,7 @@ In the table stated below we provide our detailed hardware setup.
 | Battery | Multistar 4S 5.2Ah | https://hobbyking.com/en_us/multistar-high-capacity-4s-5200mah-multi-rotor-lipo-pack.html | 32 US$ |
 | Flight Controller | PixFalcon | https://hobbyking.com/en_us/pixfalcon-micro-px4-autopilot.html | 130 US$ |
 | Airspeed sensor | Digital airspeed sensor | http://store.jdrones.com/digital_airspeed_sensor_p/senair02kit.htm | 65 US$ |
-| GNSS-Module | | | |
+| GNSS-Module | Holybro Micro M8N GPS | https://shop.holybro.com/micro-m8n-gps_p1009.html | 39 US$ |
 | Receiver | FrSky X8R | https://hobbyking.com/en_us/frsky-x8r-8-16ch-s-bus-accst-telemetry-receiver-w-smart-port-no-antenna-cover.html | 35 US$ |
 | Telemetry | 500mW 3DR Radio Telemetry Air/Ground Module 433MHz (?) | https://www.banggood.com/500mW-3DR-Radio-Telemetry-AirGround-Module-433MHz-915-MHz-For-MWC-APM-PIXHAWK-Pirate-p-982005.html?rmmds=search&ID=510651&cur_warehouse=CN | 35 US$ |
 | Consumable material | wires, glue, hook-and-loop fasteners, screws, solder, ... | | |
