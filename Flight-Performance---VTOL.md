@@ -1,5 +1,6 @@
 In this section we want to provide more informations about the whole building process of the Arkbird VTOL used for the Flight Performance Task at IMAV 2017.
 
+
 ### Hardware Configuration
 In the table stated below we provide our detailed hardware setup.
 
@@ -38,37 +39,6 @@ Moreover, the servo function must be defined. Be sure, to connect the servos in 
 |SERVO5_FUNCTION|78||”|”|
 |SERVO6_FUNCTION|77||”|”|
 |SERVO6_REVERSED|1||0:Normal 1:Reversed|”|
-
-
-### Flight Test Preparation
-
-weg?
-
-|Command|Value|Units|Options|Description|
-| --- | --- | --- | --- | --- |
-|FLTMODE_CH|5|||RC Channel to use for flight mode control|
-|FLTMODE1|10||0:Manual 1:CIRCLE 2:STABILIZE 3:TRAINING 4:ACRO 5:FBWA 6:FBWB 7:CRUISE 8:AUTOTUNE 10:Auto 11:RTL 12:Loiter 14:AVOID_ADSB 15:Guided 17:QSTABILIZE 18:QHOVER 19:QLOITER 20:QLAND 21:QRTL|Flight mode for switch position 1 (910 to 1230 and above 2049)|
-|FLTMODE2|17||”|Flight mode for switch position 2 (1231 to 1360)|
-|FLTMODE3|5|||”|Flight mode for switch position 3 (1361 to 1490)|
-|FLTMODE4|12||”|Flight mode for switch position 4 (1491 to 1620)|
-|FLTMODE5|4||”|Flight mode for switch position 5 (1621 to 1749)|
-|FLTMODE6|0||”|Flight mode for switch position 6 (1750 to 2049)|
-
-weg?
-
-|Command|Value|Units|Options|Description|
-| --- | --- | --- | --- | --- |
-|FS_LONG_ACTN|1||0:Continue 1:ReturnToLaunch 2:Glide 3:Deploy Parachute|The action to take on a long (FS_LONG_TIMEOUT seconds) failsafe event. If the aircraft was in a stabilization or manual mode when failsafe started and a long failsafe occurs then it will change to RTL mode if FS_LONG_ACTN is 0 or 1, and will change to FBWA if FS_LONG_ACTN is set to 2. If the aircraft was in an auto mode (such as AUTO or GUIDED) when the failsafe started then it will continue in the auto mode if FS_LONG_ACTN is set to 0, will change to RTL mode if FS_LONG_ACTN is set to 1 and will change to FBWA mode if FS_LONG_ACTN is set to 2. If FS_LONG_ACTION is set to 3, the parachute will be deployed (make sure the chute is configured and enabled).|
-
-
-The commanded attitude of the aircraft can be limited by the following parameters.
-
-|Command|Value|Units|Options|Description|
-| --- | --- | --- | --- | --- |
-|LIM_PITCH_MAX|3000|cdeg|0 9000|The maximum commanded pitch up angle|
-|LIM_PITCH_MIN|-3000|cdeg|-9000 0|The minimum commanded pitch down angle|
-|LIM_ROLL_CD|7000|cdeg|0 9000|The maximum commanded bank angle in either direction|
-|STALL_PREVENTION|0|0:Disabled 1:Enabled||This controls the use of stall prevention techniques, including roll limits at low speed and raising the minimum airspeed in turns. The limits are based on the aerodynamic load factor of a banked turn. This option relies on the correct ARSPD_FBW_MIN value being set correctly. Note that if you don't have an airspeed sensor then stall prevention will use an airspeed estimate based on the ground speed plus a wind estimate taken from the response of the autopilot banked turns. That synthetic airspeed estimate may be inaccurate, so you should not assume that stall prevention with no airspeed sensor will be effective.|
 
 
 ### Hand Launch and Belly Landing
@@ -128,8 +98,8 @@ For the hover mode we found the following PID gains to be satisfying.
 |Q_PXY_P|1||0.500 2.000|Loiter position controller P gain.  Converts the distance (in the latitude direction) to the target location into a desired speed which is then passed to the loiter latitude rate controller|
 |Q_TAILSIT_ANGLE|30||5 80|This is the angle at which tailsitter aircraft will change from VTOL control to fixed wing control.|
 
-### PID Tuning - Cruise
 
+### PID Tuning - Cruise
 
 |Command|Value|Units|Options|Description|
 | --- | --- | --- | --- | --- |
@@ -142,7 +112,3 @@ For the hover mode we found the following PID gains to be satisfying.
 |RUDD_DT_GAIN|10|%|0 100|gain control from rudder to differential thrust|
 |KFF_RDDRMIX|0.02||0 1|The amount of rudder mix to apply during aileron movement 0 = 0 %, 1 = 100%|
 |YAW2SRV_DAMP|0.2||0 2|This is the gain from yaw rate to rudder. It acts as a damper on yaw motion. If a basic yaw damper is required, this gain term can be incremented, whilst leaving the YAW2SRV_SLIP and YAW2SRV_INT gains at zero. Note that unlike with a standard PID controller, if this damping term is zero then the integrator will also be disabled.|
-
-
-
-
