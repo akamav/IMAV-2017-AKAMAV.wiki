@@ -7,7 +7,7 @@ In the table stated below we provide our detailed hardware setup.
 | Component | Product | URL | Cost |
 | --- | --- | --- | --- |
 | Frame | Arkbird (Plane Kit) | https://www.banggood.com/Arkbird-VTOL-Vertical-Takeoff-And-Landing-Electric-FPV-RC-Aircraft-Airplane-KIT-p-1138877.html?rmmds=search&cur_warehouse=CN | US$ 65 |
-| Motors | 2x TBS Endurance 1450 KV | http://team-blacksheep.com/products/prod:endurance_2206_1450 | 2x US$ 24.95 |
+| Motors | 2x TBS Endurance 1450 KV | http://team-blacksheep.com/products/prod:endurance_2206_1450 | 2x US$ 25 |
 | Propellers CW/CCW | 2x HQ Direct Drive 7x4" Propeller | https://redbee.de/HQ-Direct-Drive-7x4-Propeller| 2x US$ 5 |
 | ESCs | 2x Racerstar RS20A-V2 | https://www.banggood.com/Racerstar-RS20A-V2-New-20A-Blheli_S-OPTO-2-4S-ESC-Support-Oneshot42-Multishot-for-FPV-Racer-p-1072075.html?rmmds=myorder&cur_warehouse=UK | 2x US$ 12 |
 | Battery | Multistar 4S 5.2Ah | https://hobbyking.com/en_us/multistar-high-capacity-4s-5200mah-multi-rotor-lipo-pack.html | US$ 32 |
@@ -15,10 +15,10 @@ In the table stated below we provide our detailed hardware setup.
 | Airspeed sensor | Digital airspeed sensor | http://store.jdrones.com/digital_airspeed_sensor_p/senair02kit.htm | US$ 65 |
 | GNSS-Module | Holybro Micro M8N GPS | https://shop.holybro.com/micro-m8n-gps_p1009.html | US$ 39 |
 | Receiver | FrSky X8R | https://hobbyking.com/en_us/frsky-x8r-8-16ch-s-bus-accst-telemetry-receiver-w-smart-port-no-antenna-cover.html | US$ 35 |
-| Telemetry | 500mW 3DR Radio Telemetry Air/Ground Module 433MHz (?) | https://www.banggood.com/500mW-3DR-Radio-Telemetry-AirGround-Module-433MHz-915-MHz-For-MWC-APM-PIXHAWK-Pirate-p-982005.html?rmmds=search&ID=510651&cur_warehouse=CN | US$ 35 |
+| Telemetry | 3DR Radio Telemetry Air/Ground Module 433MHz | https://www.banggood.com/500mW-3DR-Radio-Telemetry-AirGround-Module-433MHz-915-MHz-For-MWC-APM-PIXHAWK-Pirate-p-982005.html?rmmds=search&ID=510651&cur_warehouse=CN | US$ 35 |
 | Consumable material | wires, glue, hook-and-loop fasteners, screws, solder, ... | | |
 | Transmitter | FrSky Taranis X9D Plus | | |
-| Ground Station | Notebook with 433MHz Telemtry Module | | |
+| Ground Station | Notebook with 433MHz Telemetry Module | | |
 
 
 ### Basic Firmware Settings
